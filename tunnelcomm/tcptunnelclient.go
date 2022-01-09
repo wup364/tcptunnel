@@ -10,13 +10,15 @@
 package tunnelcomm
 
 import (
+	"errors"
 	"io"
 	"net"
-	"pakku/utils/logs"
-	"pakku/utils/strutil"
 	"strconv"
 	"strings"
 	"time"
+
+	"github.com/wup364/pakku/utils/logs"
+	"github.com/wup364/pakku/utils/strutil"
 )
 
 // NewTCPTunnelClient 实例化TCP隧道客户端
@@ -63,6 +65,7 @@ func (c *TCPTunnelClient) Start() (err error) {
 		defer conn.Close()
 		// 1. 先清空服务端现有隧道连接缓存
 		if err = CTRLCMD.WriteCMD(conn, CTRLCMD.NEWCTRLCONN); nil == err {
+			logs.Infoln("console is connected, conn=" + conn.LocalAddr().String())
 			errorCount := 0
 			for {
 				// 2. 查询服务端的连接情况
@@ -124,7 +127,7 @@ func (c *TCPTunnelClient) handConn(conn net.Conn) {
 						err = c.dataExchangeFunc(conn, func() (err error) {
 							// 用过的CONN还是回收利用
 							// return c.writeCMD(conn, CTRLCMD.RESETCONN)
-							return nil
+							return errors.New("break")
 						})
 						if nil == err {
 							continue
