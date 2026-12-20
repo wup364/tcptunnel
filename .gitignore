@@ -1,0 +1,9 @@
+# 运行时生成的配置目录
+.conf/
+
+# pakku 首次运行生成的横幅文件
+banner.txt
+
+# 证书与私钥材料
+server-tls.key
+server-tls.crt
