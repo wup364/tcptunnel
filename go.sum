@@ -1,4 +1,4 @@
-github.com/wup364/pakku v0.0.1 h1:ncN96qJZM7gK18l7IRs1LZC67QU9kJ0Al+lAJopcykc=
-github.com/wup364/pakku v0.0.1/go.mod h1:W19oCFXIoPzNZpt3DuJ+dFPBYPgZO/gKQm8cl0y0bAg=
-golang.org/x/time v0.0.0-20220609170525-579cf78fd858 h1:Dpdu/EMxGMFgq0CeYMh4fazTD2vtlZRYE7wyynxJb9U=
-golang.org/x/time v0.0.0-20220609170525-579cf78fd858/go.mod h1:tRJNPiyCQ0inRvYxbN9jk5I+vvW/OXSQhTDSoE431IQ=
+github.com/wup364/pakku v0.1.2 h1:vZAfZ2JjVM6eeWC0khz8ghOvqXqUA94zqg07cSfjtlg=
+github.com/wup364/pakku v0.1.2/go.mod h1:ijLdkHMhg5wX2HeSfsBS7ASxpWLEmVtJKfJyJ8Xbay4=
+golang.org/x/time v0.16.0 h1:vMb6ptszcQMkcwiRTAuNNU50gom6++Q/6gY2hDM6VDE=
+golang.org/x/time v0.16.0/go.mod h1:rVKOqvZeKvrDKTQiAHJ7wmwP0RzleSphoEA9RcdLA0s=
